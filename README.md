@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/arpita296/My-Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/arpita296/My-Leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/arpita296/My-Leetcode/tree/master/0056-merge-intervals) |
 | [0118-pascals-triangle](https://github.com/arpita296/My-Leetcode/tree/master/0118-pascals-triangle) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/arpita296/My-Leetcode/tree/master/0048-rotate-image) |
 | [0509-fibonacci-number](https://github.com/arpita296/My-Leetcode/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/arpita296/My-Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/arpita296/My-Leetcode/tree/master/0054-spiral-matrix) |
 ## Simulation
 |  |
