@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0054-spiral-matrix](https://github.com/arpita296/My-Leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/arpita296/My-Leetcode/tree/master/0056-merge-intervals) |
+| [0118-pascals-triangle](https://github.com/arpita296/My-Leetcode/tree/master/0118-pascals-triangle) |
 | [0209-minimum-size-subarray-sum](https://github.com/arpita296/My-Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/arpita296/My-Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0287-find-the-duplicate-number](https://github.com/arpita296/My-Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/arpita296/My-Leetcode/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/arpita296/My-Leetcode/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
