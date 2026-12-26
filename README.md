@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/arpita296/My-Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/arpita296/My-Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/arpita296/My-Leetcode/tree/master/0141-linked-list-cycle) |
 | [0187-repeated-dna-sequences](https://github.com/arpita296/My-Leetcode/tree/master/0187-repeated-dna-sequences) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/arpita296/My-Leetcode/tree/master/0001-two-sum) |
 | [0048-rotate-image](https://github.com/arpita296/My-Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/arpita296/My-Leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/arpita296/My-Leetcode/tree/master/0056-merge-intervals) |
