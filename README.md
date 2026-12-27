@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/arpita296/My-Leetcode/tree/master/0015-3sum) |
 | [0141-linked-list-cycle](https://github.com/arpita296/My-Leetcode/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/arpita296/My-Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/arpita296/My-Leetcode/tree/master/0202-happy-number) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/arpita296/My-Leetcode/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/arpita296/My-Leetcode/tree/master/0015-3sum) |
 | [0048-rotate-image](https://github.com/arpita296/My-Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/arpita296/My-Leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/arpita296/My-Leetcode/tree/master/0056-merge-intervals) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/arpita296/My-Leetcode/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/arpita296/My-Leetcode/tree/master/0056-merge-intervals) |
 ## Quicksort
 |  |
