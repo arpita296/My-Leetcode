@@ -41,7 +41,7 @@ class Solution {
         if(c2>mini){
             res.add(el2);
         }
-
+        Collections.sort(res);
         return res;
     }
 }
